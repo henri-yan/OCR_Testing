@@ -1,0 +1,547 @@
+{
+  "summary": {
+    "raw_text_questions": 18,
+    "spatial_clusters": 38,
+    "matched": 17,
+    "missing_in_spatial": 1,
+    "extra_in_spatial": 21,
+    "mismatched": 1,
+    "match_rate": 94.4
+  },
+  "matched": [
+    {
+      "raw_text_question": "12. Were you claiming or receiving unemployment prior to this disability?",
+      "spatial_question": "12. Were you claiming or receiving unemployment prior to this disability?",
+      "similarity": 1.0,
+      "raw_text_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_selected": [
+        "No"
+      ],
+      "options_match": true,
+      "type_match": true
+    },
+    {
+      "raw_text_question": "A. Are you receiving wages, salary or separation pay?",
+      "spatial_question": "A. Are you receiving wages, salary or separation pay?",
+      "similarity": 1.0,
+      "raw_text_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_selected": [
+        "No"
+      ],
+      "options_match": true,
+      "type_match": true
+    },
+    {
+      "raw_text_question": "1. Unemployment Benefits?",
+      "spatial_question": "1. Unemployment Benefits?",
+      "similarity": 1.0,
+      "raw_text_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_selected": [
+        "No"
+      ],
+      "options_match": true,
+      "type_match": true
+    },
+    {
+      "raw_text_question": "2. Paid Family Leave?",
+      "spatial_question": "2. Paid Family Leave?",
+      "similarity": 1.0,
+      "raw_text_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_selected": [
+        "No"
+      ],
+      "options_match": true,
+      "type_match": true
+    },
+    {
+      "raw_text_question": "3. Workers' compensation for work-connected disability?",
+      "spatial_question": "3. Workers' compensation for work-connected disability?",
+      "similarity": 1.0,
+      "raw_text_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_selected": [
+        "No"
+      ],
+      "options_match": true,
+      "type_match": true
+    },
+    {
+      "raw_text_question": "4. No-Fault motor vehicle accident?",
+      "spatial_question": "4. No-Fault motor vehicle accident?",
+      "similarity": 1.0,
+      "raw_text_options": [
+        "Yes"
+      ],
+      "spatial_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_selected": [
+        "No"
+      ],
+      "options_match": false,
+      "type_match": false
+    },
+    {
+      "raw_text_question": "No or personal injury involving third party?",
+      "spatial_question": "No or personal injury involving third party?",
+      "similarity": 1.0,
+      "raw_text_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_selected": [
+        "No"
+      ],
+      "options_match": true,
+      "type_match": true
+    },
+    {
+      "raw_text_question": "5. Long-term disability benefits under the Federal Social Security Act for this disability?",
+      "spatial_question": "5. Long-term disability benefits under the Federal Social Security Act for this disability?",
+      "similarity": 1.0,
+      "raw_text_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_selected": [
+        "No"
+      ],
+      "options_match": true,
+      "type_match": true
+    },
+    {
+      "raw_text_question": "14. In the year (52 weeks) before your disability began, have you received disability benefits for other periods of disability?",
+      "spatial_question": "14. In the year (52 weeks) before your disability began, have you received disability benefits for other periods of disability?",
+      "similarity": 1.0,
+      "raw_text_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_selected": [
+        "No"
+      ],
+      "options_match": true,
+      "type_match": true
+    },
+    {
+      "raw_text_question": "15. In the year (52 weeks) before your disability began, have you received Paid Family Leave?",
+      "spatial_question": "15. In the year (52 weeks) before your disability began, have you received Paid Family Leave?",
+      "similarity": 1.0,
+      "raw_text_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_selected": [
+        "Yes"
+      ],
+      "options_match": true,
+      "type_match": true
+    },
+    {
+      "raw_text_question": "under Disability Law within 5 days of your notice or request for disability forms?",
+      "spatial_question": "under Disability Law within 5 days of your notice or request for disability forms?",
+      "similarity": 1.0,
+      "raw_text_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_selected": [],
+      "options_match": true,
+      "type_match": true
+    },
+    {
+      "raw_text_question": "No If \"Yes\", has medical been filed with the Board?",
+      "spatial_question": "No If \"Yes\", has medical been filed with the Board?",
+      "similarity": 1.0,
+      "raw_text_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_selected": [],
+      "options_match": true,
+      "type_match": true
+    },
+    {
+      "raw_text_question": "4. Is the employee a member of a union that provides the statutory disability benefits?",
+      "spatial_question": "4. Is the employee a member of a union that provides the statutory disability benefits?",
+      "similarity": 1.0,
+      "raw_text_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_selected": [
+        "No"
+      ],
+      "options_match": true,
+      "type_match": true
+    },
+    {
+      "raw_text_question": "6. Were wages continued during disability?",
+      "spatial_question": "6. Were wages continued during disability?",
+      "similarity": 1.0,
+      "raw_text_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_selected": [
+        "No"
+      ],
+      "options_match": true,
+      "type_match": true
+    },
+    {
+      "raw_text_question": "If yes, is reimbursement requested by employer?",
+      "spatial_question": "If yes, is reimbursement requested by employer?",
+      "similarity": 1.0,
+      "raw_text_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_selected": [
+        "Yes"
+      ],
+      "options_match": true,
+      "type_match": true
+    },
+    {
+      "raw_text_question": "7. Is the employee's disability work-related?",
+      "spatial_question": "7. Is the employee's disability work-related?",
+      "similarity": 1.0,
+      "raw_text_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_selected": [
+        "No"
+      ],
+      "options_match": true,
+      "type_match": true
+    },
+    {
+      "raw_text_question": "10. Is employee still in your employment?",
+      "spatial_question": "10. Is employee still in your employment?",
+      "similarity": 1.0,
+      "raw_text_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_selected": [
+        "Yes"
+      ],
+      "options_match": true,
+      "type_match": true
+    }
+  ],
+  "missing_in_spatial": [
+    {
+      "question": "Does employee contribute to the costs of state-mandated disability premium?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "line_number": 611,
+      "type": "yes_no"
+    }
+  ],
+  "extra_in_spatial": [
+    {
+      "question": "5. Date of Birth: 07/17/2000 6. Gender",
+      "options": [
+        "M",
+        "F",
+        "X"
+      ],
+      "selected": [
+        "X"
+      ],
+      "type": "gender"
+    },
+    {
+      "question": "Did you work on that day?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "selected": [
+        "No"
+      ],
+      "type": "yes_no"
+    },
+    {
+      "question": "Have you recovered from this disability?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "selected": [
+        "No"
+      ],
+      "type": "yes_no"
+    },
+    {
+      "question": "Have you since worked for wages or profit?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "selected": [
+        "No"
+      ],
+      "type": "yes_no"
+    },
+    {
+      "question": "11. Union Member",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "selected": [
+        "No"
+      ],
+      "type": "yes_no"
+    },
+    {
+      "question": "I have",
+      "options": [
+        "received"
+      ],
+      "selected": [],
+      "type": "single"
+    },
+    {
+      "question": "2. Gender",
+      "options": [
+        "M",
+        "F",
+        "X"
+      ],
+      "selected": [
+        "X"
+      ],
+      "type": "gender"
+    },
+    {
+      "question": "5. Claimant hospitalized?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "selected": [
+        "Yes"
+      ],
+      "type": "yes_no"
+    },
+    {
+      "question": "6. Operation indicated?",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "selected": [
+        "Yes"
+      ],
+      "type": "yes_no"
+    },
+    {
+      "question": "estimated delivery date OR",
+      "options": [
+        "actual delivery date"
+      ],
+      "selected": [],
+      "type": "single"
+    },
+    {
+      "question": "Employee's role",
+      "options": [
+        "Employee"
+      ],
+      "selected": [
+        "Employee"
+      ],
+      "type": "single"
+    },
+    {
+      "question": "Employee",
+      "options": [
+        "Proprietor"
+      ],
+      "selected": [],
+      "type": "single"
+    },
+    {
+      "question": "Proprietor",
+      "options": [
+        "Partner"
+      ],
+      "selected": [],
+      "type": "single"
+    },
+    {
+      "question": "Partner",
+      "options": [
+        "Spouse of Employer"
+      ],
+      "selected": [],
+      "type": "single"
+    },
+    {
+      "question": "Spouse of Employer",
+      "options": [
+        "Owner"
+      ],
+      "selected": [],
+      "type": "single"
+    },
+    {
+      "question": "Owner",
+      "options": [
+        "Co-Owner"
+      ],
+      "selected": [],
+      "type": "single"
+    },
+    {
+      "question": "NYS Disability",
+      "options": [
+        "PFL",
+        "Both Disability and PFL"
+      ],
+      "selected": [
+        "PFL"
+      ],
+      "type": "binary"
+    },
+    {
+      "question": "Both Disability and PFL",
+      "options": [
+        "None"
+      ],
+      "selected": [],
+      "type": "single"
+    },
+    {
+      "question": "Paper Check",
+      "options": [
+        "Direct Deposit (ACH)"
+      ],
+      "selected": [],
+      "type": "single"
+    },
+    {
+      "question": "4. Account Type",
+      "options": [
+        "Checking Account"
+      ],
+      "selected": [],
+      "type": "single"
+    },
+    {
+      "question": "Checking Account",
+      "options": [
+        "Savings Account"
+      ],
+      "selected": [
+        "Savings Account"
+      ],
+      "type": "single"
+    }
+  ],
+  "mismatched": [
+    {
+      "raw_text_question": "4. No-Fault motor vehicle accident?",
+      "spatial_question": "4. No-Fault motor vehicle accident?",
+      "similarity": 1.0,
+      "raw_text_options": [
+        "Yes"
+      ],
+      "spatial_options": [
+        "Yes",
+        "No"
+      ],
+      "spatial_selected": [
+        "No"
+      ],
+      "options_match": false,
+      "type_match": false
+    }
+  ]
+}

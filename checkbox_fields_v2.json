@@ -1,0 +1,1056 @@
+{
+  "config": {
+    "y_tolerance": 0.018,
+    "x_gap_threshold": 0.08
+  },
+  "summary": {
+    "total_checkboxes": 77,
+    "total_clusters": 43,
+    "clusters_with_questions": 43,
+    "clusters_with_selections": 29,
+    "cluster_types": {
+      "single": 15,
+      "gender": 2,
+      "yes_no": 23,
+      "multi_select": 1,
+      "binary": 2
+    }
+  },
+  "clusters": [
+    {
+      "page": 1,
+      "y_position": 0.1134,
+      "x_range": [
+        0.0479,
+        0.0622
+      ],
+      "type": "single",
+      "question": "Before you apply for NY DBL",
+      "options": [
+        {
+          "label": "Understand your rights - Review form DB271S - Statement of Rights (enclosed)",
+          "selected": false,
+          "x": 0.0479
+        }
+      ],
+      "selected_values": []
+    },
+    {
+      "page": 1,
+      "y_position": 0.136,
+      "x_range": [
+        0.0479,
+        0.0622
+      ],
+      "type": "single",
+      "question": "Understand your rights - Review form DB271S - Statement of Rights (enclosed)",
+      "options": [
+        {
+          "label": "Notify your employer as soon as possible. Your employer should also provide you with a statement of rights (DB271S) within 5 days. Your health condition may also be covered under other program(s) administered by or offered by your employer (e.g. FMLA, employer provided STD, paid sick leave, etc.). Understand all of your leave options before filing.",
+          "selected": false,
+          "x": 0.0479
+        }
+      ],
+      "selected_values": []
+    },
+    {
+      "page": 1,
+      "y_position": 0.2962,
+      "x_range": [
+        0.0475,
+        0.0608
+      ],
+      "type": "single",
+      "question": "illegible claim packages may result in processing delays. Copies of all documents should be retained for your records.",
+      "options": [
+        {
+          "label": "Complete Part A - Claimant's Statement Sign and date the form after you have stopped working. Refer to our DB450 guide if you need additional help completing this section of the form.",
+          "selected": false,
+          "x": 0.0475
+        }
+      ],
+      "selected_values": []
+    },
+    {
+      "page": 1,
+      "y_position": 0.3363,
+      "x_range": [
+        0.0475,
+        0.0606
+      ],
+      "type": "single",
+      "question": "DB450 guide if you need additional help completing this section of the form.",
+      "options": [
+        {
+          "label": "Your health care provider (HCP) completes Part B - Health Care Provider's Statement",
+          "selected": false,
+          "x": 0.0475
+        }
+      ],
+      "selected_values": []
+    },
+    {
+      "page": 4,
+      "y_position": 0.1753,
+      "x_range": [
+        0.7193,
+        0.8376
+      ],
+      "type": "gender",
+      "question": "5. Date of Birth: 07/17/2000 6. Gender",
+      "options": [
+        {
+          "label": "M",
+          "selected": false,
+          "x": 0.7193
+        },
+        {
+          "label": "F",
+          "selected": false,
+          "x": 0.7711
+        },
+        {
+          "label": "X",
+          "selected": true,
+          "x": 0.817
+        }
+      ],
+      "selected_values": [
+        "X"
+      ]
+    },
+    {
+      "page": 4,
+      "y_position": 0.231,
+      "x_range": [
+        0.6172,
+        0.6919
+      ],
+      "type": "yes_no",
+      "question": "Did you work on that day?",
+      "options": [
+        {
+          "label": "Yes",
+          "selected": false,
+          "x": 0.6172
+        },
+        {
+          "label": "No",
+          "selected": true,
+          "x": 0.6704
+        }
+      ],
+      "selected_values": [
+        "No"
+      ]
+    },
+    {
+      "page": 4,
+      "y_position": 0.2682,
+      "x_range": [
+        0.3399,
+        0.4119
+      ],
+      "type": "yes_no",
+      "question": "Have you recovered from this disability?",
+      "options": [
+        {
+          "label": "Yes",
+          "selected": false,
+          "x": 0.3399
+        },
+        {
+          "label": "No",
+          "selected": true,
+          "x": 0.3899
+        }
+      ],
+      "selected_values": [
+        "No"
+      ]
+    },
+    {
+      "page": 4,
+      "y_position": 0.3033,
+      "x_range": [
+        0.3648,
+        0.4366
+      ],
+      "type": "yes_no",
+      "question": "Have you since worked for wages or profit?",
+      "options": [
+        {
+          "label": "Yes",
+          "selected": false,
+          "x": 0.3648
+        },
+        {
+          "label": "No",
+          "selected": true,
+          "x": 0.4146
+        }
+      ],
+      "selected_values": [
+        "No"
+      ]
+    },
+    {
+      "page": 4,
+      "y_position": 0.8709,
+      "x_range": [
+        0.5937,
+        0.6665
+      ],
+      "type": "yes_no",
+      "question": "11. Union Member",
+      "options": [
+        {
+          "label": "Yes",
+          "selected": false,
+          "x": 0.5937
+        },
+        {
+          "label": "No",
+          "selected": true,
+          "x": 0.647
+        }
+      ],
+      "selected_values": [
+        "No"
+      ]
+    },
+    {
+      "page": 4,
+      "y_position": 0.9061,
+      "x_range": [
+        0.5365,
+        0.6074
+      ],
+      "type": "yes_no",
+      "question": "12. Were you claiming or receiving unemployment prior to this disability?",
+      "options": [
+        {
+          "label": "Yes",
+          "selected": false,
+          "x": 0.5365
+        },
+        {
+          "label": "No",
+          "selected": true,
+          "x": 0.5879
+        }
+      ],
+      "selected_values": [
+        "No"
+      ]
+    },
+    {
+      "page": 5,
+      "y_position": 0.0689,
+      "x_range": [
+        0.4483,
+        0.5192
+      ],
+      "type": "yes_no",
+      "question": "A. Are you receiving wages, salary or separation pay?",
+      "options": [
+        {
+          "label": "Yes",
+          "selected": false,
+          "x": 0.4483
+        },
+        {
+          "label": "No",
+          "selected": true,
+          "x": 0.4999
+        }
+      ],
+      "selected_values": [
+        "No"
+      ]
+    },
+    {
+      "page": 5,
+      "y_position": 0.0981,
+      "x_range": [
+        0.2928,
+        0.3636
+      ],
+      "type": "yes_no",
+      "question": "B. Are you receiving or claiming",
+      "options": [
+        {
+          "label": "Yes",
+          "selected": false,
+          "x": 0.2928
+        },
+        {
+          "label": "No",
+          "selected": true,
+          "x": 0.3446
+        }
+      ],
+      "selected_values": [
+        "No"
+      ]
+    },
+    {
+      "page": 5,
+      "y_position": 0.1064,
+      "x_range": [
+        0.4754,
+        0.6349
+      ],
+      "type": "yes_no",
+      "question": "3. Workers' compensation for work-connected disability?",
+      "options": [
+        {
+          "label": "Yes",
+          "selected": false,
+          "x": 0.4754
+        },
+        {
+          "label": "No",
+          "selected": true,
+          "x": 0.525
+        },
+        {
+          "label": "Yes",
+          "selected": false,
+          "x": 0.5665
+        },
+        {
+          "label": "No",
+          "selected": true,
+          "x": 0.6163
+        }
+      ],
+      "selected_values": [
+        "No",
+        "No"
+      ]
+    },
+    {
+      "page": 5,
+      "y_position": 0.1349,
+      "x_range": [
+        0.3428,
+        0.4085
+      ],
+      "type": "yes_no",
+      "question": "4. No-Fault motor vehicle accident?",
+      "options": [
+        {
+          "label": "Yes",
+          "selected": false,
+          "x": 0.3428
+        },
+        {
+          "label": "No",
+          "selected": true,
+          "x": 0.3895
+        }
+      ],
+      "selected_values": [
+        "No"
+      ]
+    },
+    {
+      "page": 5,
+      "y_position": 0.1358,
+      "x_range": [
+        0.6964,
+        0.7614
+      ],
+      "type": "yes_no",
+      "question": "No or personal injury involving third party?",
+      "options": [
+        {
+          "label": "Yes",
+          "selected": false,
+          "x": 0.6964
+        },
+        {
+          "label": "No",
+          "selected": true,
+          "x": 0.7428
+        }
+      ],
+      "selected_values": [
+        "No"
+      ]
+    },
+    {
+      "page": 5,
+      "y_position": 0.1547,
+      "x_range": [
+        0.6735,
+        0.7433
+      ],
+      "type": "yes_no",
+      "question": "No or personal injury involving third party?",
+      "options": [
+        {
+          "label": "Yes",
+          "selected": false,
+          "x": 0.6735
+        },
+        {
+          "label": "No",
+          "selected": true,
+          "x": 0.7248
+        }
+      ],
+      "selected_values": [
+        "No"
+      ]
+    },
+    {
+      "page": 5,
+      "y_position": 0.1989,
+      "x_range": [
+        0.136,
+        0.1551
+      ],
+      "type": "single",
+      "question": "I have",
+      "options": [
+        {
+          "label": "received",
+          "selected": false,
+          "x": 0.136
+        }
+      ],
+      "selected_values": []
+    },
+    {
+      "page": 5,
+      "y_position": 0.2356,
+      "x_range": [
+        0.8464,
+        0.9128
+      ],
+      "type": "yes_no",
+      "question": "14. In the year (52 weeks) before your disability began, have you received disability benefits for other periods of disability?",
+      "options": [
+        {
+          "label": "Yes",
+          "selected": false,
+          "x": 0.8464
+        },
+        {
+          "label": "No",
+          "selected": true,
+          "x": 0.8942
+        }
+      ],
+      "selected_values": [
+        "No"
+      ]
+    },
+    {
+      "page": 5,
+      "y_position": 0.2708,
+      "x_range": [
+        0.673,
+        0.7394
+      ],
+      "type": "yes_no",
+      "question": "15. In the year (52 weeks) before your disability began, have you received Paid Family Leave?",
+      "options": [
+        {
+          "label": "Yes",
+          "selected": true,
+          "x": 0.673
+        },
+        {
+          "label": "No",
+          "selected": false,
+          "x": 0.7209
+        }
+      ],
+      "selected_values": [
+        "Yes"
+      ]
+    },
+    {
+      "page": 5,
+      "y_position": 0.3317,
+      "x_range": [
+        0.5963,
+        0.6583
+      ],
+      "type": "yes_no",
+      "question": "under Disability Law within 5 days of your notice or request for disability forms?",
+      "options": [
+        {
+          "label": "Yes",
+          "selected": false,
+          "x": 0.5963
+        },
+        {
+          "label": "No",
+          "selected": false,
+          "x": 0.6447
+        }
+      ],
+      "selected_values": []
+    },
+    {
+      "page": 5,
+      "y_position": 0.5563,
+      "x_range": [
+        0.136,
+        0.2408
+      ],
+      "type": "gender",
+      "question": "2. Gender",
+      "options": [
+        {
+          "label": "M",
+          "selected": false,
+          "x": 0.136
+        },
+        {
+          "label": "F",
+          "selected": false,
+          "x": 0.1844
+        },
+        {
+          "label": "X",
+          "selected": true,
+          "x": 0.2256
+        }
+      ],
+      "selected_values": [
+        "X"
+      ]
+    },
+    {
+      "page": 5,
+      "y_position": 0.6643,
+      "x_range": [
+        0.2474,
+        0.3101
+      ],
+      "type": "yes_no",
+      "question": "5. Claimant hospitalized?",
+      "options": [
+        {
+          "label": "Yes",
+          "selected": true,
+          "x": 0.2474
+        },
+        {
+          "label": "No",
+          "selected": false,
+          "x": 0.2969
+        }
+      ],
+      "selected_values": [
+        "Yes"
+      ]
+    },
+    {
+      "page": 5,
+      "y_position": 0.687,
+      "x_range": [
+        0.2474,
+        0.3101
+      ],
+      "type": "yes_no",
+      "question": "5. Claimant hospitalized?",
+      "options": [
+        {
+          "label": "Yes",
+          "selected": true,
+          "x": 0.2474
+        },
+        {
+          "label": "No",
+          "selected": false,
+          "x": 0.2969
+        }
+      ],
+      "selected_values": [
+        "Yes"
+      ]
+    },
+    {
+      "page": 5,
+      "y_position": 0.803,
+      "x_range": [
+        0.0972,
+        0.1104
+      ],
+      "type": "single",
+      "question": "e.If pregnancy related, please check box and enter the date",
+      "options": [
+        {
+          "label": "estimated delivery date OR",
+          "selected": false,
+          "x": 0.0972
+        }
+      ],
+      "selected_values": []
+    },
+    {
+      "page": 5,
+      "y_position": 0.803,
+      "x_range": [
+        0.2806,
+        0.2938
+      ],
+      "type": "single",
+      "question": "estimated delivery date OR",
+      "options": [
+        {
+          "label": "actual delivery date",
+          "selected": false,
+          "x": 0.2806
+        }
+      ],
+      "selected_values": []
+    },
+    {
+      "page": 5,
+      "y_position": 0.8387,
+      "x_range": [
+        0.0796,
+        0.1426
+      ],
+      "type": "yes_no",
+      "question": "8. In your opinion, is this disability the result of injury arising out of and in the course of employment or occupational disease?",
+      "options": [
+        {
+          "label": "Yes",
+          "selected": false,
+          "x": 0.0796
+        },
+        {
+          "label": "No",
+          "selected": true,
+          "x": 0.1294
+        }
+      ],
+      "selected_values": [
+        "No"
+      ]
+    },
+    {
+      "page": 5,
+      "y_position": 0.8389,
+      "x_range": [
+        0.5006,
+        0.5631
+      ],
+      "type": "yes_no",
+      "question": "No If \"Yes\", has medical been filed with the Board?",
+      "options": [
+        {
+          "label": "Yes",
+          "selected": false,
+          "x": 0.5006
+        },
+        {
+          "label": "No",
+          "selected": false,
+          "x": 0.5504
+        }
+      ],
+      "selected_values": []
+    },
+    {
+      "page": 6,
+      "y_position": 0.2723,
+      "x_range": [
+        0.6784,
+        0.7463
+      ],
+      "type": "yes_no",
+      "question": "4. Is the employee a member of a union that provides the statutory disability benefits?",
+      "options": [
+        {
+          "label": "Yes",
+          "selected": false,
+          "x": 0.6784
+        },
+        {
+          "label": "No",
+          "selected": true,
+          "x": 0.7277
+        }
+      ],
+      "selected_values": [
+        "No"
+      ]
+    },
+    {
+      "page": 6,
+      "y_position": 0.3578,
+      "x_range": [
+        0.1961,
+        0.4808
+      ],
+      "type": "multi_select",
+      "question": "Employee's role",
+      "options": [
+        {
+          "label": "Employee",
+          "selected": true,
+          "x": 0.1961
+        },
+        {
+          "label": "Proprietor",
+          "selected": false,
+          "x": 0.2904
+        },
+        {
+          "label": "Partner",
+          "selected": false,
+          "x": 0.3853
+        },
+        {
+          "label": "Spouse of Employer",
+          "selected": false,
+          "x": 0.4642
+        }
+      ],
+      "selected_values": [
+        "Employee"
+      ]
+    },
+    {
+      "page": 6,
+      "y_position": 0.358,
+      "x_range": [
+        0.6256,
+        0.7194
+      ],
+      "type": "binary",
+      "question": "Spouse of Employer",
+      "options": [
+        {
+          "label": "Owner",
+          "selected": false,
+          "x": 0.6256
+        },
+        {
+          "label": "Co-Owner",
+          "selected": false,
+          "x": 0.7028
+        }
+      ],
+      "selected_values": []
+    },
+    {
+      "page": 6,
+      "y_position": 0.4439,
+      "x_range": [
+        0.3805,
+        0.4464
+      ],
+      "type": "yes_no",
+      "question": "6. Were wages continued during disability?",
+      "options": [
+        {
+          "label": "Yes",
+          "selected": false,
+          "x": 0.3805
+        },
+        {
+          "label": "No",
+          "selected": true,
+          "x": 0.4293
+        }
+      ],
+      "selected_values": [
+        "No"
+      ]
+    },
+    {
+      "page": 6,
+      "y_position": 0.4968,
+      "x_range": [
+        0.421,
+        0.4874
+      ],
+      "type": "yes_no",
+      "question": "If yes, is reimbursement requested by employer?",
+      "options": [
+        {
+          "label": "Yes",
+          "selected": true,
+          "x": 0.421
+        },
+        {
+          "label": "No",
+          "selected": false,
+          "x": 0.4703
+        }
+      ],
+      "selected_values": [
+        "Yes"
+      ]
+    },
+    {
+      "page": 6,
+      "y_position": 0.551,
+      "x_range": [
+        0.3851,
+        0.4513
+      ],
+      "type": "yes_no",
+      "question": "7. Is the employee's disability work-related?",
+      "options": [
+        {
+          "label": "Yes",
+          "selected": false,
+          "x": 0.3851
+        },
+        {
+          "label": "No",
+          "selected": true,
+          "x": 0.4342
+        }
+      ],
+      "selected_values": [
+        "No"
+      ]
+    },
+    {
+      "page": 6,
+      "y_position": 0.8489,
+      "x_range": [
+        0.0896,
+        0.105
+      ],
+      "type": "single",
+      "question": "9. In the preceding 52 weeks has the employee taken leave for",
+      "options": [
+        {
+          "label": "NYS Disability",
+          "selected": false,
+          "x": 0.0896
+        }
+      ],
+      "selected_values": []
+    },
+    {
+      "page": 6,
+      "y_position": 0.8489,
+      "x_range": [
+        0.2189,
+        0.2945
+      ],
+      "type": "binary",
+      "question": "NYS Disability",
+      "options": [
+        {
+          "label": "PFL",
+          "selected": true,
+          "x": 0.2189
+        },
+        {
+          "label": "Both Disability and PFL",
+          "selected": false,
+          "x": 0.2794
+        }
+      ],
+      "selected_values": [
+        "PFL"
+      ]
+    },
+    {
+      "page": 6,
+      "y_position": 0.8489,
+      "x_range": [
+        0.4662,
+        0.4818
+      ],
+      "type": "single",
+      "question": "Both Disability and PFL",
+      "options": [
+        {
+          "label": "None",
+          "selected": false,
+          "x": 0.4662
+        }
+      ],
+      "selected_values": []
+    },
+    {
+      "page": 6,
+      "y_position": 0.908,
+      "x_range": [
+        0.3604,
+        0.4266
+      ],
+      "type": "yes_no",
+      "question": "10. Is employee still in your employment?",
+      "options": [
+        {
+          "label": "Yes",
+          "selected": true,
+          "x": 0.3604
+        },
+        {
+          "label": "No",
+          "selected": false,
+          "x": 0.4115
+        }
+      ],
+      "selected_values": [
+        "Yes"
+      ]
+    },
+    {
+      "page": 8,
+      "y_position": 0.4196,
+      "x_range": [
+        0.1057,
+        0.1228
+      ],
+      "type": "single",
+      "question": "confirming accountholder name, routing number and account number).",
+      "options": [
+        {
+          "label": "Paper Check",
+          "selected": true,
+          "x": 0.1057
+        }
+      ],
+      "selected_values": [
+        "Paper Check"
+      ]
+    },
+    {
+      "page": 8,
+      "y_position": 0.4196,
+      "x_range": [
+        0.2548,
+        0.2719
+      ],
+      "type": "single",
+      "question": "Paper Check",
+      "options": [
+        {
+          "label": "Direct Deposit (ACH)",
+          "selected": false,
+          "x": 0.2548
+        }
+      ],
+      "selected_values": []
+    },
+    {
+      "page": 8,
+      "y_position": 0.6584,
+      "x_range": [
+        0.1114,
+        0.1307
+      ],
+      "type": "single",
+      "question": "dollar amount per week $0.60",
+      "options": [
+        {
+          "label": "No",
+          "selected": true,
+          "x": 0.1114
+        }
+      ],
+      "selected_values": [
+        "No"
+      ]
+    },
+    {
+      "page": 9,
+      "y_position": 0.3781,
+      "x_range": [
+        0.2504,
+        0.2666
+      ],
+      "type": "single",
+      "question": "4. Account Type",
+      "options": [
+        {
+          "label": "Checking Account",
+          "selected": false,
+          "x": 0.2504
+        }
+      ],
+      "selected_values": []
+    },
+    {
+      "page": 9,
+      "y_position": 0.3788,
+      "x_range": [
+        0.4527,
+        0.4689
+      ],
+      "type": "single",
+      "question": "Checking Account",
+      "options": [
+        {
+          "label": "Savings Account",
+          "selected": true,
+          "x": 0.4527
+        }
+      ],
+      "selected_values": [
+        "Savings Account"
+      ]
+    },
+    {
+      "page": 9,
+      "y_position": 0.8919,
+      "x_range": [
+        0.1154,
+        0.1297
+      ],
+      "type": "single",
+      "question": "EOBs and payment history via claims portal registration on shelterpoint.com.",
+      "options": [
+        {
+          "label": "Check this box if you do not want to receive paper EOBs in the mail if your direct deposit request is approved.",
+          "selected": true,
+          "x": 0.1154
+        }
+      ],
+      "selected_values": [
+        "Check this box if you do not want to receive paper EOBs in the mail if your direct deposit request is approved."
+      ]
+    }
+  ],
+  "field_mappings": {
+    "5. Date of Birth: 07/17/2000 6. Gender": "X",
+    "Did you work on that day?": "No",
+    "Have you recovered from this disability?": "No",
+    "Have you since worked for wages or profit?": "No",
+    "11. Union Member": "No",
+    "12. Were you claiming or receiving unemployment prior to this disability?": "No",
+    "A. Are you receiving wages, salary or separation pay?": "No",
+    "B. Are you receiving or claiming": "No",
+    "3. Workers' compensation for work-connected disability?": [
+      "No",
+      "No"
+    ],
+    "4. No-Fault motor vehicle accident?": "No",
+    "No or personal injury involving third party?": "No",
+    "14. In the year (52 weeks) before your disability began, have you received disability benefits for other periods of disability?": "No",
+    "15. In the year (52 weeks) before your disability began, have you received Paid Family Leave?": "Yes",
+    "2. Gender": "X",
+    "5. Claimant hospitalized?": "Yes",
+    "8. In your opinion, is this disability the result of injury arising out of and in the course of employment or occupational disease?": "No",
+    "4. Is the employee a member of a union that provides the statutory disability benefits?": "No",
+    "Employee's role": "Employee",
+    "6. Were wages continued during disability?": "No",
+    "If yes, is reimbursement requested by employer?": "Yes",
+    "7. Is the employee's disability work-related?": "No",
+    "NYS Disability": "PFL",
+    "10. Is employee still in your employment?": "Yes",
+    "confirming accountholder name, routing number and account number).": "Paper Check",
+    "dollar amount per week $0.60": "No",
+    "Checking Account": "Savings Account",
+    "EOBs and payment history via claims portal registration on shelterpoint.com.": "Check this box if you do not want to receive paper EOBs in the mail if your direct deposit request is approved."
+  }
+}

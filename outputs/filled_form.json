@@ -1,0 +1,1516 @@
+{
+  "filled_form": {
+    "partA_claimant": {
+      "section": "Part A - Claimant's Information",
+      "fields": [
+        {
+          "name": "Last Name",
+          "type": "text",
+          "value": "Fadel",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "First Name",
+          "type": "text",
+          "value": "Amos",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "MI",
+          "type": "text",
+          "value": "F",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mailing Address (Street & Apt. #)",
+          "type": "text",
+          "value": "391 Timothy Park",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "City",
+          "type": "text",
+          "value": "Florence-Graham",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "State",
+          "type": "text",
+          "value": "NY",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Zip",
+          "type": "text",
+          "value": "93912",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Daytime Phone #",
+          "type": "text",
+          "value": "491.395.5702",
+          "source": "key_value",
+          "confidence": 0.929
+        },
+        {
+          "name": "Email Address",
+          "type": "text",
+          "value": "Elva_Cronin-Farrell@yahoo.com",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Social Security #",
+          "type": "text",
+          "value": "939 -93 -9391",
+          "source": "key_value",
+          "confidence": 0.938
+        },
+        {
+          "name": "Date of Birth",
+          "type": "date",
+          "value": "07 / 17 / 2000",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Gender",
+          "type": "select",
+          "value": "X",
+          "source": "checkbox",
+          "confidence": 0.9,
+          "options": [
+            "M",
+            "F",
+            "X"
+          ]
+        },
+        {
+          "name": "Describe your disability (if injury, also state how, when and where it occurred)",
+          "type": "text",
+          "value": "Lumbar disc herniation L5-S1 with sciatica Sharp pain and numbness down right leg. Lifted grandchild on 12/28/2025. Cannot sit >30 min or lift >10 lb. MRI confirme",
+          "source": "key_value",
+          "confidence": 0.987
+        },
+        {
+          "name": "Date you became disabled",
+          "type": "date",
+          "value": "12 /29",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Did you work on that day?",
+          "type": "yes/no",
+          "value": "No",
+          "source": "checkbox",
+          "confidence": 0.9
+        },
+        {
+          "name": "Have you recovered from this disability?",
+          "type": "yes/no",
+          "value": "No",
+          "source": "checkbox",
+          "confidence": 0.9
+        },
+        {
+          "name": "If Yes, date you were able to return to work",
+          "type": "date",
+          "value": "03 /18",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Have you since worked for wages or profit?",
+          "type": "yes/no",
+          "value": "No",
+          "source": "checkbox",
+          "confidence": 0.9
+        },
+        {
+          "name": "If Yes, list dates",
+          "type": "text",
+          "value": null,
+          "source": null,
+          "confidence": null
+        }
+      ]
+    },
+    "partA_employer": {
+      "section": "Part A - Last Employer(s) Prior to Disability",
+      "fields": [
+        {
+          "name": "Firm or Trade Name",
+          "type": "text",
+          "value": "Nolan, Moen and Littel",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Address",
+          "type": "text",
+          "value": "9184 Rafael Grove Suite 699, Fort Gerhardborough, NY 42702",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Area Code + Phone Number",
+          "type": "text",
+          "value": "368-601-5142",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "First Day (MM/DD/YYYY)",
+          "type": "date",
+          "value": "12/28/2021",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Last Day Worked (MM/DD/YYYY)",
+          "type": "date",
+          "value": "12/28/2025",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Average Weekly Wage (Include Bonuses, Tips, Commissions, Reasonable Value of Board, Rent, etc.)",
+          "type": "currency",
+          "value": "1068.56",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Firm or Trade Name (Secondary)",
+          "type": "text",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "Address (Secondary)",
+          "type": "text",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "Area Code + Phone Number (Secondary)",
+          "type": "text",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "First Day (MM/DD/YYYY) (Secondary)",
+          "type": "date",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "Last Day Worked (MM/DD/YYYY) (Secondary)",
+          "type": "date",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "Average Weekly Wage (Secondary)",
+          "type": "currency",
+          "value": null,
+          "source": null,
+          "confidence": null
+        }
+      ]
+    },
+    "partA_wages_table": {
+      "section": "Part A - Wages Table (Question 9)",
+      "fields": [
+        {
+          "name": "Week 1 - Last Day Worked (MM/DD/YYYY)",
+          "type": "date",
+          "value": "12/28/2025",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 1 - No. of Days Worked",
+          "type": "number",
+          "value": "5",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 1 - Gross Amount Paid",
+          "type": "currency",
+          "value": "1158.45",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 2 - Last Day Worked (MM/DD/YYYY)",
+          "type": "date",
+          "value": "12/21/2025",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 2 - No. of Days Worked",
+          "type": "number",
+          "value": "5",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 2 - Gross Amount Paid",
+          "type": "currency",
+          "value": "1090.00",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 3 - Last Day Worked (MM/DD/YYYY)",
+          "type": "date",
+          "value": "12/14/2025",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 3 - No. of Days Worked",
+          "type": "number",
+          "value": "5",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 3 - Gross Amount Paid",
+          "type": "currency",
+          "value": "989.34",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 4 - Last Day Worked (MM/DD/YYYY)",
+          "type": "date",
+          "value": "12/07/2025",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 4 - No. of Days Worked",
+          "type": "number",
+          "value": "5",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 4 - Gross Amount Paid",
+          "type": "currency",
+          "value": "1127.16",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 5 - Last Day Worked (MM/DD/YYYY)",
+          "type": "date",
+          "value": "11/30/2025",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 5 - No. of Days Worked",
+          "type": "number",
+          "value": "5",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 5 - Gross Amount Paid",
+          "type": "currency",
+          "value": "1044.64",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 6 - Last Day Worked (MM/DD/YYYY)",
+          "type": "date",
+          "value": "11/23/2025",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 6 - No. of Days Worked",
+          "type": "number",
+          "value": "5",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 6 - Gross Amount Paid",
+          "type": "currency",
+          "value": "976.45",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 7 - Last Day Worked (MM/DD/YYYY)",
+          "type": "date",
+          "value": "11/16/2025",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 7 - No. of Days Worked",
+          "type": "number",
+          "value": "5",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 7 - Gross Amount Paid",
+          "type": "currency",
+          "value": "1105.47",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 8 - Last Day Worked (MM/DD/YYYY)",
+          "type": "date",
+          "value": "11/09/2025",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 8 - No. of Days Worked",
+          "type": "number",
+          "value": "5",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 8 - Gross Amount Paid",
+          "type": "currency",
+          "value": "1056.99",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Calculated average gross weekly wage",
+          "type": "currency",
+          "value": "1068.56",
+          "source": "key_value",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "partA_employment": {
+      "section": "Part A - Employment Details",
+      "fields": [
+        {
+          "name": "My job is or was",
+          "type": "text",
+          "value": "Principal Paradigm Strategist",
+          "source": "key_value",
+          "confidence": 0.914
+        },
+        {
+          "name": "Union Member",
+          "type": "yes/no",
+          "value": "No",
+          "source": "checkbox",
+          "confidence": 0.9
+        },
+        {
+          "name": "Occupation",
+          "type": "text",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "Name of Union or Local Number",
+          "type": "text",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "Were you claiming or receiving unemployment prior to this disability?",
+          "type": "yes/no",
+          "value": "No",
+          "source": "checkbox",
+          "confidence": 0.9
+        },
+        {
+          "name": "If you did not claim or if you claimed but did not receive unemployment insurance benefits after LAST DAY WORKED, explain reasons fully",
+          "type": "text",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "If you did receive unemployment benefits, provide all periods collected",
+          "type": "text",
+          "value": null,
+          "source": null,
+          "confidence": null
+        }
+      ]
+    },
+    "partA_benefits": {
+      "section": "Part A - Question 13 Benefits/Claims",
+      "fields": [
+        {
+          "name": "Claim Number",
+          "type": "text",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "13.A. Are you receiving wages, salary or separation pay?",
+          "type": "yes/no",
+          "value": "No",
+          "source": "checkbox",
+          "confidence": 0.9
+        },
+        {
+          "name": "13.B.1. Unemployment Benefits?",
+          "type": "yes/no",
+          "value": "No",
+          "source": "checkbox",
+          "confidence": 0.9
+        },
+        {
+          "name": "13.B.2. Paid Family Leave?",
+          "type": "yes/no",
+          "value": "No",
+          "source": "checkbox",
+          "confidence": 0.9
+        },
+        {
+          "name": "13.B.3. Workers' compensation for work-connected disability?",
+          "type": "yes/no",
+          "value": "No",
+          "source": "checkbox",
+          "confidence": 0.9
+        },
+        {
+          "name": "13.B.4. No-Fault motor vehicle accident?",
+          "type": "yes/no",
+          "value": "No",
+          "source": "checkbox",
+          "confidence": 0.9
+        },
+        {
+          "name": "13.B.4. personal injury involving third party?",
+          "type": "yes/no",
+          "value": "No",
+          "source": "checkbox",
+          "confidence": 0.9
+        },
+        {
+          "name": "13.B.5. Long-term disability benefits under the Federal Social Security Act?",
+          "type": "yes/no",
+          "value": "No",
+          "source": "checkbox",
+          "confidence": 0.9
+        },
+        {
+          "name": "I have received/claimed from",
+          "type": "text",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "for the period from",
+          "type": "date",
+          "value": "/ /",
+          "source": "key_value",
+          "confidence": 0.848
+        },
+        {
+          "name": "for the period to",
+          "type": "date",
+          "value": null,
+          "source": null,
+          "confidence": null
+        }
+      ]
+    },
+    "partA_priorBenefits": {
+      "section": "Part A - Prior Benefits (Questions 14-16)",
+      "fields": [
+        {
+          "name": "14. In the year (52 weeks) before your disability began, have you received disability benefits for other periods of disability?",
+          "type": "yes/no",
+          "value": "No",
+          "source": "checkbox",
+          "confidence": 0.9
+        },
+        {
+          "name": "If yes, Paid by",
+          "type": "text",
+          "value": "ShelterPoint Life",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "from (14)",
+          "type": "date",
+          "value": "06/29/2025",
+          "source": "key_value",
+          "confidence": 0.727
+        },
+        {
+          "name": "to (14)",
+          "type": "date",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "15. In the year (52 weeks) before your disability began, have you received Paid Family Leave?",
+          "type": "yes/no",
+          "value": "Yes",
+          "source": "checkbox",
+          "confidence": 0.9
+        },
+        {
+          "name": "If yes, Paid by (15)",
+          "type": "text",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "from (15)",
+          "type": "date",
+          "value": "/ /",
+          "source": "key_value",
+          "confidence": 0.727
+        },
+        {
+          "name": "to (15)",
+          "type": "date",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "16. Did your employer provide you with your rights under Disability Law within 5 days?",
+          "type": "yes/no",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "Claimant's Signature Date",
+          "type": "date",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "On behalf of Claimant",
+          "type": "text",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "Address (on behalf)",
+          "type": "text",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "Relationship to Claimant",
+          "type": "text",
+          "value": null,
+          "source": null,
+          "confidence": null
+        }
+      ]
+    },
+    "partB_healthCareProvider": {
+      "section": "Part B - Health Care Provider's Statement",
+      "fields": [
+        {
+          "name": "Last Name (Patient)",
+          "type": "text",
+          "value": "Fadel",
+          "source": "key_value",
+          "confidence": 0.692
+        },
+        {
+          "name": "First Name (Patient)",
+          "type": "text",
+          "value": "Amos",
+          "source": "key_value",
+          "confidence": 0.714
+        },
+        {
+          "name": "MI (Patient)",
+          "type": "text",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "Gender (Patient)",
+          "type": "select",
+          "value": "F",
+          "source": "option_match",
+          "confidence": 0.8,
+          "options": [
+            "M",
+            "F",
+            "X"
+          ]
+        },
+        {
+          "name": "Date of Birth (Patient)",
+          "type": "date",
+          "value": "07/17/2000",
+          "source": "key_value",
+          "confidence": 0.722
+        },
+        {
+          "name": "Diagnosis/Analysis",
+          "type": "text",
+          "value": "Distal radius fracture, right wrist, closed, displaced",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Diagnosis Code",
+          "type": "text",
+          "value": "S52.531A",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "a. Claimant's symptoms",
+          "type": "text",
+          "value": "Severe wrist pain, swelling, inability to grip or lift",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "b. Objective findings",
+          "type": "text",
+          "value": "Swelling, deformity, tenderness, limited wrist ROM",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "5. Claimant hospitalized?",
+          "type": "yes/no",
+          "value": "Yes",
+          "source": "checkbox",
+          "confidence": 0.9
+        },
+        {
+          "name": "From (hospitalized)",
+          "type": "date",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "To (hospitalized)",
+          "type": "date",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "6. Operation indicated?",
+          "type": "yes/no",
+          "value": "Yes",
+          "source": "checkbox",
+          "confidence": 0.9
+        },
+        {
+          "name": "a. Type",
+          "type": "text",
+          "value": "Prostatectomy",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "b. Date",
+          "type": "date",
+          "value": "12 / 30 / 2025",
+          "source": "key_value",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "partB_dates_table": {
+      "section": "Part B - Question 7 Dates Table",
+      "fields": [
+        {
+          "name": "7.a. Date of your first treatment for this disability",
+          "type": "date",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "7.b. Date of your most recent treatment for this disability",
+          "type": "date",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "7.c. Date Claimant was unable to work because of this disability",
+          "type": "date",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "7.d. Date Claimant will again be able to perform work",
+          "type": "date",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "7.e. If pregnancy related, estimated delivery date",
+          "type": "date",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "7.e. If pregnancy related, actual delivery date",
+          "type": "date",
+          "value": null,
+          "source": null,
+          "confidence": null
+        }
+      ]
+    },
+    "partB_certification": {
+      "section": "Part B - Certification",
+      "fields": [
+        {
+          "name": "8. Is this disability the result of injury arising out of and in the course of employment or occupational disease?",
+          "type": "yes/no",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "If Yes, has medical been filed with the Board?",
+          "type": "yes/no",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "I certify that I am a (Physician, Chiropractor, Dentist, Podiatrist, Psychologist, Nurse-Midwife)",
+          "type": "text",
+          "value": "Physician",
+          "source": "key_value",
+          "confidence": 0.859
+        },
+        {
+          "name": "Licensed or Certified in the State of",
+          "type": "text",
+          "value": "NY",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "License Number",
+          "type": "text",
+          "value": "3960250",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Health Care Provider's Printed Name",
+          "type": "text",
+          "value": "Dr. Sammy Howell",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Health Care Provider's Signature Date",
+          "type": "date",
+          "value": "310 Heathcote Ville",
+          "source": "key_value",
+          "confidence": 0.769
+        },
+        {
+          "name": "Health Care Provider's Address",
+          "type": "text",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "Phone #",
+          "type": "text",
+          "value": "800-365-4999",
+          "source": "key_value",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "partC_employer": {
+      "section": "Part C - Employer Information",
+      "fields": [
+        {
+          "name": "Policy #",
+          "type": "text",
+          "value": "JUAMBDY5",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Business Name",
+          "type": "text",
+          "value": "Nolan, Moen and Littel",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Mailing Address",
+          "type": "text",
+          "value": "9184 Rafael Grove Suite 699",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "City, State, Zip Code",
+          "type": "text",
+          "value": "Fort Gerhardborough, NY 42702",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Country (if not U.S.A.)",
+          "type": "text",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "2. Employer's FEIN",
+          "type": "text",
+          "value": "02 -",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Employer's contact name for questions relating to disability",
+          "type": "text",
+          "value": "Bertha Wintheiser",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Employer's contact telephone number",
+          "type": "text",
+          "value": "368-601-5142",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Employer's contact email address",
+          "type": "text",
+          "value": "Junior93@hotmail.com",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "4. Is the employee a member of a union that provides the statutory disability benefits?",
+          "type": "yes/no",
+          "value": "No",
+          "source": "checkbox",
+          "confidence": 0.9
+        },
+        {
+          "name": "*If yes, provide Union name, address, and contact information",
+          "type": "text",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "Employee's role",
+          "type": "select",
+          "value": "Employee",
+          "source": "checkbox",
+          "confidence": 0.9,
+          "options": [
+            "Employee",
+            "Proprietor",
+            "Partner",
+            "Spouse of Employer",
+            "Owner",
+            "Co-Owner"
+          ]
+        },
+        {
+          "name": "Employee's date of hire (MM/DD/YYYY)",
+          "type": "date",
+          "value": "12/28/2021",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Date employee last worked",
+          "type": "date",
+          "value": "12/28/2025",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Date employee returned to work (if applicable)",
+          "type": "date",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "6. Were wages continued during disability?",
+          "type": "yes/no",
+          "value": "No",
+          "source": "checkbox",
+          "confidence": 0.9
+        },
+        {
+          "name": "If yes, what type? (PTO, sick time, other)",
+          "type": "text",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "If yes, is reimbursement requested by employer?",
+          "type": "yes/no",
+          "value": "Yes",
+          "source": "checkbox",
+          "confidence": 0.9
+        },
+        {
+          "name": "7. Is the employee's disability work-related?",
+          "type": "yes/no",
+          "value": "No",
+          "source": "checkbox",
+          "confidence": 0.9
+        }
+      ]
+    },
+    "partC_wages_table": {
+      "section": "Part C - Question 8 Wages Table",
+      "fields": [
+        {
+          "name": "Week 1 - Week ending date (MM/DD/YYYY)",
+          "type": "date",
+          "value": "12/28/2025",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 1 - No. of days worked",
+          "type": "number",
+          "value": "4",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 1 - Gross amount paid",
+          "type": "currency",
+          "value": "1158.45",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 2 - Week ending date (MM/DD/YYYY)",
+          "type": "date",
+          "value": "12/21/2025",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 2 - No. of days worked",
+          "type": "number",
+          "value": "5",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 2 - Gross amount paid",
+          "type": "currency",
+          "value": "1090.00",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 3 - Week ending date (MM/DD/YYYY)",
+          "type": "date",
+          "value": "12/14/2025",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 3 - No. of days worked",
+          "type": "number",
+          "value": "5",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 3 - Gross amount paid",
+          "type": "currency",
+          "value": "989.34",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 4 - Week ending date (MM/DD/YYYY)",
+          "type": "date",
+          "value": "12/07/2025",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 4 - No. of days worked",
+          "type": "number",
+          "value": "4",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 4 - Gross amount paid",
+          "type": "currency",
+          "value": "1127.16",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 5 - Week ending date (MM/DD/YYYY)",
+          "type": "date",
+          "value": "11/30/2025",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 5 - No. of days worked",
+          "type": "number",
+          "value": "5",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 5 - Gross amount paid",
+          "type": "currency",
+          "value": "1044.64",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 6 - Week ending date (MM/DD/YYYY)",
+          "type": "date",
+          "value": "11/23/2025",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 6 - No. of days worked",
+          "type": "number",
+          "value": "4",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 6 - Gross amount paid",
+          "type": "currency",
+          "value": "976.45",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 7 - Week ending date (MM/DD/YYYY)",
+          "type": "date",
+          "value": "11/16/2025",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 7 - No. of days worked",
+          "type": "number",
+          "value": "4",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 7 - Gross amount paid",
+          "type": "currency",
+          "value": "1105.47",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 8 - Week ending date (MM/DD/YYYY)",
+          "type": "date",
+          "value": "11/09/2025",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 8 - No. of days worked",
+          "type": "number",
+          "value": "5",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Week 8 - Gross amount paid",
+          "type": "currency",
+          "value": "1056.99",
+          "source": "table",
+          "confidence": 1.0
+        },
+        {
+          "name": "Calculated average gross weekly wage",
+          "type": "currency",
+          "value": "1068.56",
+          "source": "key_value",
+          "confidence": 1.0
+        }
+      ]
+    },
+    "partC_priorLeave": {
+      "section": "Part C - Prior Leave and Employment Status",
+      "fields": [
+        {
+          "name": "9. In the preceding 52 weeks has the employee taken leave for",
+          "type": "select",
+          "value": null,
+          "source": null,
+          "confidence": null,
+          "options": [
+            "NYS Disability",
+            "PFL",
+            "Both Disability and PFL",
+            "None"
+          ]
+        },
+        {
+          "name": "Disability: Please provide specific dates for disability",
+          "type": "text",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "PFL: Please provide specific dates for PFL",
+          "type": "text",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "10. Is employee still in your employment?",
+          "type": "yes/no",
+          "value": "Yes",
+          "source": "checkbox",
+          "confidence": 0.9
+        },
+        {
+          "name": "If no, date employment was terminated",
+          "type": "date",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "11. If employee received unemployment benefits, date the benefit was last received",
+          "type": "date",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "Employer Name and Title",
+          "type": "text",
+          "value": "Bertha Wintheiser, Senior Web Representative",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Employer Contact Phone Number",
+          "type": "text",
+          "value": "368-601-5142",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Date (Employer Signature)",
+          "type": "date",
+          "value": null,
+          "source": null,
+          "confidence": null
+        }
+      ]
+    },
+    "supplement_part1": {
+      "section": "DB450 Supplement - Part 1 (Claimant)",
+      "fields": [
+        {
+          "name": "Claimant Last Name",
+          "type": "text",
+          "value": "Fadel",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Claimant First Name",
+          "type": "text",
+          "value": "Amos",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "SSN/I-Tin",
+          "type": "text",
+          "value": "939 - 93 - 9391",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Date of Birth (Supplement)",
+          "type": "date",
+          "value": "2000",
+          "source": "key_value",
+          "confidence": 0.667
+        },
+        {
+          "name": "Benefit Payment Preference",
+          "type": "select",
+          "value": null,
+          "source": null,
+          "confidence": null,
+          "options": [
+            "Paper Check",
+            "Direct Deposit (ACH)"
+          ]
+        },
+        {
+          "name": "Claimant Signature Date (Supplement)",
+          "type": "date",
+          "value": null,
+          "source": null,
+          "confidence": null
+        }
+      ]
+    },
+    "supplement_part2": {
+      "section": "DB450 Supplement - Part 2 (Employer)",
+      "fields": [
+        {
+          "name": "Employer Name (Business Name)",
+          "type": "text",
+          "value": "Nolan, Moen and Littel",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Employer FEIN",
+          "type": "text",
+          "value": "02 - 1611708",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "ShelterPoint DBL Policy #",
+          "type": "text",
+          "value": "JUAMBDY5",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Does employee contribute to the costs of state-mandated disability premium?",
+          "type": "yes/no",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "dollar amount per week",
+          "type": "currency",
+          "value": "$0.60",
+          "source": "key_value",
+          "confidence": 0.917
+        },
+        {
+          "name": "or percentage of contribution",
+          "type": "text",
+          "value": "%",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Employer Name & Title",
+          "type": "text",
+          "value": "Bertha Wintheiser, Senior Web Representative",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Employer Contact Email",
+          "type": "text",
+          "value": "Junior93@hotmail.com",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Employer Contact Phone #",
+          "type": "text",
+          "value": ") 601-5142",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "Date Signed (Employer Supplement)",
+          "type": "date",
+          "value": null,
+          "source": null,
+          "confidence": null
+        }
+      ]
+    },
+    "directDeposit": {
+      "section": "Direct Deposit Enrollment Form",
+      "fields": [
+        {
+          "name": "1. Claimant Name (First name, Last name)",
+          "type": "text",
+          "value": "Amos Fadel",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "2. Social Security Number or I-TIN (9 digits)",
+          "type": "text",
+          "value": "939 93 9391",
+          "source": "key_value",
+          "confidence": 1.0
+        },
+        {
+          "name": "3. ShelterPoint Life Claim Number(s)",
+          "type": "text",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "4. Account Type",
+          "type": "select",
+          "value": null,
+          "source": null,
+          "confidence": null,
+          "options": [
+            "Checking Account",
+            "Savings Account"
+          ]
+        },
+        {
+          "name": "Check this box if you do not want to receive paper EOBs in the mail",
+          "type": "checkbox",
+          "value": null,
+          "source": null,
+          "confidence": null
+        },
+        {
+          "name": "Date (mm/dd/yyyy)",
+          "type": "date",
+          "value": "01/19/2026",
+          "source": "key_value",
+          "confidence": 1.0
+        }
+      ]
+    }
+  },
+  "stats": {
+    "total_fields": 192,
+    "filled_fields": 141,
+    "from_kv": 69,
+    "from_checkbox": 23,
+    "from_table": 49,
+    "blank_intentional": 0
+  },
+  "unfilled_fields": [
+    "partA_claimant.If Yes, list dates",
+    "partA_employer.Firm or Trade Name (Secondary)",
+    "partA_employer.Address (Secondary)",
+    "partA_employer.Area Code + Phone Number (Secondary)",
+    "partA_employer.First Day (MM/DD/YYYY) (Secondary)",
+    "partA_employer.Last Day Worked (MM/DD/YYYY) (Secondary)",
+    "partA_employer.Average Weekly Wage (Secondary)",
+    "partA_employment.Occupation",
+    "partA_employment.Name of Union or Local Number",
+    "partA_employment.If you did not claim or if you claimed but did not receive unemployment insurance benefits after LAST DAY WORKED, explain reasons fully",
+    "partA_employment.If you did receive unemployment benefits, provide all periods collected",
+    "partA_benefits.Claim Number",
+    "partA_benefits.I have received/claimed from",
+    "partA_benefits.for the period to",
+    "partA_priorBenefits.to (14)",
+    "partA_priorBenefits.If yes, Paid by (15)",
+    "partA_priorBenefits.to (15)",
+    "partA_priorBenefits.16. Did your employer provide you with your rights under Disability Law within 5 days?",
+    "partA_priorBenefits.Claimant's Signature Date",
+    "partA_priorBenefits.On behalf of Claimant",
+    "partA_priorBenefits.Address (on behalf)",
+    "partA_priorBenefits.Relationship to Claimant",
+    "partB_healthCareProvider.MI (Patient)",
+    "partB_healthCareProvider.From (hospitalized)",
+    "partB_healthCareProvider.To (hospitalized)",
+    "partB_dates_table.7.a. Date of your first treatment for this disability",
+    "partB_dates_table.7.b. Date of your most recent treatment for this disability",
+    "partB_dates_table.7.c. Date Claimant was unable to work because of this disability",
+    "partB_dates_table.7.d. Date Claimant will again be able to perform work",
+    "partB_dates_table.7.e. If pregnancy related, estimated delivery date",
+    "partB_dates_table.7.e. If pregnancy related, actual delivery date",
+    "partB_certification.8. Is this disability the result of injury arising out of and in the course of employment or occupational disease?",
+    "partB_certification.If Yes, has medical been filed with the Board?",
+    "partB_certification.Health Care Provider's Address",
+    "partC_employer.Country (if not U.S.A.)",
+    "partC_employer.*If yes, provide Union name, address, and contact information",
+    "partC_employer.Date employee returned to work (if applicable)",
+    "partC_employer.If yes, what type? (PTO, sick time, other)",
+    "partC_priorLeave.9. In the preceding 52 weeks has the employee taken leave for",
+    "partC_priorLeave.Disability: Please provide specific dates for disability",
+    "partC_priorLeave.PFL: Please provide specific dates for PFL",
+    "partC_priorLeave.If no, date employment was terminated",
+    "partC_priorLeave.11. If employee received unemployment benefits, date the benefit was last received",
+    "partC_priorLeave.Date (Employer Signature)",
+    "supplement_part1.Benefit Payment Preference",
+    "supplement_part1.Claimant Signature Date (Supplement)",
+    "supplement_part2.Does employee contribute to the costs of state-mandated disability premium?",
+    "supplement_part2.Date Signed (Employer Supplement)",
+    "directDeposit.3. ShelterPoint Life Claim Number(s)",
+    "directDeposit.4. Account Type",
+    "directDeposit.Check this box if you do not want to receive paper EOBs in the mail"
+  ]
+}

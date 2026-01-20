@@ -1,0 +1,682 @@
+================================================================================
+CHECKBOX PROCESSOR DEBUG REPORT
+================================================================================
+
+## AUTO-TUNE ANALYSIS
+----------------------------------------
+Confidence: HIGH
+Suggested Y tolerance: 0.012
+Suggested X gap threshold: 0.06
+
+Notes:
+  - Y gaps found: 71, X gaps found: 46
+
+Y-Gap Analysis:
+  Count: 71
+  Range: [0.0000, 0.5683]
+  Mean: 0.0439, Median: 0.0002
+  Bimodal: True
+  Small gaps: 42, Large gaps: 29
+
+X-Gap Analysis:
+  Count: 46
+  Range: [-0.0143, 0.3580]
+  Mean: 0.0601, Median: 0.0326
+  Bimodal: True
+  Small gaps: 33, Large gaps: 13
+
+
+## CLUSTERING DECISIONS
+----------------------------------------
+
+Total split decisions: 42
+
+  [Y_SPLIT] Page 1
+    Y gap 0.0226 > tolerance 0.012
+
+  [Y_SPLIT] Page 1
+    Y gap 0.1605 > tolerance 0.012
+
+  [Y_SPLIT] Page 1
+    Y gap 0.0401 > tolerance 0.012
+
+  [Y_SPLIT] Page 4
+    Y gap 0.0554 > tolerance 0.012
+
+  [Y_SPLIT] Page 4
+    Y gap 0.0371 > tolerance 0.012
+
+  [Y_SPLIT] Page 4
+    Y gap 0.0349 > tolerance 0.012
+
+  [Y_SPLIT] Page 4
+    Y gap 0.5684 > tolerance 0.012
+
+  [Y_SPLIT] Page 4
+    Y gap 0.0352 > tolerance 0.012
+
+  [Y_SPLIT] Page 5
+    Y gap 0.0292 > tolerance 0.012
+
+  [Y_SPLIT] Page 5
+    Y gap 0.0164 > tolerance 0.012
+
+  [Y_SPLIT] Page 5
+    Y gap 0.0203 > tolerance 0.012
+
+  [Y_SPLIT] Page 5
+    Y gap 0.0194 > tolerance 0.012
+
+  [Y_SPLIT] Page 5
+    Y gap 0.0441 > tolerance 0.012
+
+  [Y_SPLIT] Page 5
+    Y gap 0.0366 > tolerance 0.012
+
+  [Y_SPLIT] Page 5
+    Y gap 0.0353 > tolerance 0.012
+
+  [Y_SPLIT] Page 5
+    Y gap 0.0625 > tolerance 0.012
+
+  [Y_SPLIT] Page 5
+    Y gap 0.2240 > tolerance 0.012
+
+  [Y_SPLIT] Page 5
+    Y gap 0.1089 > tolerance 0.012
+
+  [Y_SPLIT] Page 5
+    Y gap 0.0225 > tolerance 0.012
+
+  [Y_SPLIT] Page 5
+    Y gap 0.1160 > tolerance 0.012
+
+
+## CLUSTER SUMMARY
+----------------------------------------
+
+Page 1 | Y=0.113 | Type: single
+  Labels: ['Understand your']
+  Selected: None
+  Question: NOT FOUND...
+
+Page 1 | Y=0.136 | Type: single
+  Labels: ['Notify your emp']
+  Selected: None
+  Question: NOT FOUND...
+
+Page 1 | Y=0.296 | Type: single
+  Labels: ['Complete Part A']
+  Selected: None
+  Question: NOT FOUND...
+
+Page 1 | Y=0.336 | Type: single
+  Labels: ['Your health car']
+  Selected: None
+  Question: NOT FOUND...
+
+Page 4 | Y=0.175 | Type: gender
+  Labels: ['M', 'F', 'X']
+  Selected: ['X']
+  Question: 5. Date of Birth: 07/17/2000 6. Gender...
+
+Page 4 | Y=0.231 | Type: yes_no
+  Labels: ['Yes', 'No']
+  Selected: ['No']
+  Question: Did you work on that day?...
+
+Page 4 | Y=0.268 | Type: yes_no
+  Labels: ['Yes', 'No']
+  Selected: ['No']
+  Question: Have you recovered from this disability?...
+
+Page 4 | Y=0.303 | Type: yes_no
+  Labels: ['Yes', 'No']
+  Selected: ['No']
+  Question: Have you since worked for wages or profit?...
+
+Page 4 | Y=0.871 | Type: yes_no
+  Labels: ['Yes', 'No']
+  Selected: ['No']
+  Question: 11. Union Member...
+
+Page 4 | Y=0.906 | Type: yes_no
+  Labels: ['Yes', 'No']
+  Selected: ['No']
+  Question: 12. Were you claiming or receiving unemployment prior to thi...
+
+Page 5 | Y=0.069 | Type: yes_no
+  Labels: ['Yes', 'No']
+  Selected: ['No']
+  Question: A. Are you receiving wages, salary or separation pay?...
+
+Page 5 | Y=0.098 | Type: yes_no
+  Labels: ['Yes', 'No']
+  Selected: ['No']
+  Question: 1. Unemployment Benefits?...
+
+Page 5 | Y=0.098 | Type: yes_no
+  Labels: ['Yes', 'No']
+  Selected: ['No']
+  Question: 2. Paid Family Leave?...
+
+Page 5 | Y=0.115 | Type: yes_no
+  Labels: ['Yes', 'No']
+  Selected: ['No']
+  Question: 3. Workers' compensation for work-connected disability?...
+
+Page 5 | Y=0.135 | Type: yes_no
+  Labels: ['Yes', 'No']
+  Selected: ['No']
+  Question: 4. No-Fault motor vehicle accident?...
+
+Page 5 | Y=0.136 | Type: yes_no
+  Labels: ['Yes', 'No']
+  Selected: ['No']
+  Question: No or personal injury involving third party?...
+
+Page 5 | Y=0.155 | Type: yes_no
+  Labels: ['Yes', 'No']
+  Selected: ['No']
+  Question: 5. Long-term disability benefits under the Federal Social Se...
+
+Page 5 | Y=0.199 | Type: single
+  Labels: ['received']
+  Selected: None
+  Question: I have...
+
+Page 5 | Y=0.236 | Type: yes_no
+  Labels: ['Yes', 'No']
+  Selected: ['No']
+  Question: 14. In the year (52 weeks) before your disability began, hav...
+
+Page 5 | Y=0.271 | Type: yes_no
+  Labels: ['Yes', 'No']
+  Selected: ['Yes']
+  Question: 15. In the year (52 weeks) before your disability began, hav...
+
+Page 5 | Y=0.332 | Type: yes_no
+  Labels: ['Yes', 'No']
+  Selected: None
+  Question: under Disability Law within 5 days of your notice or request...
+
+Page 5 | Y=0.556 | Type: gender
+  Labels: ['M', 'F', 'X']
+  Selected: ['X']
+  Question: 2. Gender...
+
+Page 5 | Y=0.664 | Type: yes_no
+  Labels: ['Yes', 'No']
+  Selected: ['Yes']
+  Question: 5. Claimant hospitalized?...
+
+Page 5 | Y=0.687 | Type: yes_no
+  Labels: ['Yes', 'No']
+  Selected: ['Yes']
+  Question: 6. Operation indicated?...
+
+Page 5 | Y=0.803 | Type: single
+  Labels: ['estimated deliv']
+  Selected: None
+  Question: NOT FOUND...
+
+Page 5 | Y=0.803 | Type: single
+  Labels: ['actual delivery']
+  Selected: None
+  Question: estimated delivery date OR...
+
+Page 5 | Y=0.839 | Type: yes_no
+  Labels: ['Yes', 'No']
+  Selected: ['No']
+  Question: NOT FOUND...
+
+Page 5 | Y=0.839 | Type: yes_no
+  Labels: ['Yes', 'No']
+  Selected: None
+  Question: No If "Yes", has medical been filed with the Board?...
+
+Page 6 | Y=0.272 | Type: yes_no
+  Labels: ['Yes', 'No']
+  Selected: ['No']
+  Question: 4. Is the employee a member of a union that provides the sta...
+
+Page 6 | Y=0.358 | Type: single
+  Labels: ['Employee']
+  Selected: ['Employee']
+  Question: Employee's role...
+
+Page 6 | Y=0.358 | Type: single
+  Labels: ['Proprietor']
+  Selected: None
+  Question: Employee...
+
+Page 6 | Y=0.358 | Type: single
+  Labels: ['Partner']
+  Selected: None
+  Question: Proprietor...
+
+Page 6 | Y=0.358 | Type: single
+  Labels: ['Spouse of Emplo']
+  Selected: None
+  Question: Partner...
+
+Page 6 | Y=0.358 | Type: single
+  Labels: ['Owner']
+  Selected: None
+  Question: Spouse of Employer...
+
+Page 6 | Y=0.358 | Type: single
+  Labels: ['Co-Owner']
+  Selected: None
+  Question: Owner...
+
+Page 6 | Y=0.444 | Type: yes_no
+  Labels: ['Yes', 'No']
+  Selected: ['No']
+  Question: 6. Were wages continued during disability?...
+
+Page 6 | Y=0.497 | Type: yes_no
+  Labels: ['Yes', 'No']
+  Selected: ['Yes']
+  Question: If yes, is reimbursement requested by employer?...
+
+Page 6 | Y=0.551 | Type: yes_no
+  Labels: ['Yes', 'No']
+  Selected: ['No']
+  Question: 7. Is the employee's disability work-related?...
+
+Page 6 | Y=0.849 | Type: single
+  Labels: ['NYS Disability']
+  Selected: None
+  Question: NOT FOUND...
+
+Page 6 | Y=0.849 | Type: binary
+  Labels: ['PFL', 'Both Disability']
+  Selected: ['PFL']
+  Question: NYS Disability...
+
+Page 6 | Y=0.849 | Type: single
+  Labels: ['None']
+  Selected: None
+  Question: Both Disability and PFL...
+
+Page 6 | Y=0.908 | Type: yes_no
+  Labels: ['Yes', 'No']
+  Selected: ['Yes']
+  Question: 10. Is employee still in your employment?...
+
+Page 8 | Y=0.420 | Type: single
+  Labels: ['Paper Check']
+  Selected: ['Paper Check']
+  Question: NOT FOUND...
+
+Page 8 | Y=0.420 | Type: single
+  Labels: ['Direct Deposit ']
+  Selected: None
+  Question: Paper Check...
+
+Page 8 | Y=0.658 | Type: single
+  Labels: ['No']
+  Selected: ['No']
+  Question: NOT FOUND...
+
+Page 9 | Y=0.378 | Type: single
+  Labels: ['Checking Accoun']
+  Selected: None
+  Question: 4. Account Type...
+
+Page 9 | Y=0.379 | Type: single
+  Labels: ['Savings Account']
+  Selected: ['Savings Account']
+  Question: Checking Account...
+
+Page 9 | Y=0.892 | Type: single
+  Labels: ['Check this box ']
+  Selected: ['Check this box if you do not want to receive paper EOBs in the mail if your direct deposit request is approved.']
+  Question: NOT FOUND...
+
+
+## PAGE VISUALIZATIONS
+----------------------------------------
+
+Page 1 Visualization (100x50)
+====================================================================================================
+Legend: ■=Selected □=Unselected ─=Cluster ·=Text
+----------------------------------------------------------------------------------------------------
+0.00|                                                                                                    
+    |         ·                     ·                                                                    
+    |         ·                                                                                          
+    |    ·                                                                                               
+    |    ·                                                                                               
+0.10|   ──□──                                                                                            
+    |   ──□──                                                                                            
+    |       ·                                                                                            
+    |       ·                                                                                            
+    |       ·                                                                                            
+0.20|    ·                                                                                               
+    |    ·                                                                                               
+    |    ·                                                                                               
+    |    ·                                                                                               
+    |   ──□──                                                                                            
+0.31|       ·                                                                                            
+    |   ──□─                                                                                             
+    |       ·                                                                                            
+    |       ·                                                                                            
+    |       ·                                                                                            
+0.41|       ·                                                                                            
+    |                                                                                                    
+    |      ··                                                                                            
+    |       ·                                                                                            
+    |       ·                                                                                            
+0.51|       ·                                                                                            
+    |    ·                                                                                               
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+0.61|                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+0.71|                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+0.82|                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+0.92|                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+----------------------------------------------------------------------------------------------------
+    |.         .         .         .         .         .         .         .         .         .         
+
+Page 4 Visualization (100x50)
+====================================================================================================
+Legend: ■=Selected □=Unselected ─=Cluster ·=Text
+----------------------------------------------------------------------------------------------------
+0.00|                                                                                ·                   
+    |         ·                            ·                                                             
+    |                                                                 ·                                  
+    |      ·                                                                                             
+    |      ·                                     ·                                   ·                   
+0.10|      ·                                                                                             
+    |      ··                       ·                                                                    
+    |    ·               ·                                                                               
+    |      ·                              ·                                ──□────□───■──                
+    |      ·                                                                                             
+0.20|      ·                                                                                             
+    |      ·                                   ·                 ──□────■──                              
+    |                                                                                                    
+    |       ·                        ──□────■──                                                          
+    |                                   ──□────■──                                                       
+0.31|                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+0.41|                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+0.51|                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+0.61|                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+0.71|                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+0.82|                                                                                                    
+    |                                                                                                    
+    |                                                         ──□─────■─                                 
+    |                                                                                                    
+    |                                                    ──□────■──                                      
+0.92|                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+----------------------------------------------------------------------------------------------------
+    |.         .         .         .         .         .         .         .         .         .         
+
+Page 5 Visualization (100x50)
+====================================================================================================
+Legend: ■=Selected □=Unselected ─=Cluster ·=Text
+----------------------------------------------------------------------------------------------------
+0.00|                                                                                                    
+    |      ·                                                         ·                                   
+    |      ·                                                                                             
+    |        ·                                  ──□────■──                                               
+    |        · ·                ──□─────■─    ·             ──□───■──                                    
+0.10|          ·                                   ──□───■──                                             
+    |          ·                     ──□────■──                         ──□────■──                       
+    |          ·                                                      ──□────■──                         
+    |                                                                                                    
+    |        ·   ──□──                                                                                   
+0.20|                                                                                                    
+    |                                                                                  ──□────■──        
+    |                                                                                                    
+    |                                                                 ──■────□──                         
+    |                                                                                                    
+0.31|                                                                                                    
+    |                                                          ─□────□──                                 
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+0.41|                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+0.51|                                                                                                    
+    |                                                                                                    
+    |            ──□───□────■─                                                                           
+    |                                                                                                    
+    |                                                                                                    
+0.61|                                                                                                    
+    |                                                                                                    
+    |                       ──■────□─                                                                    
+    |                       ──■────□─                                                                    
+    |                                                                                                    
+0.71|                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |        ──□─              ──□──                                                                     
+0.82|                                                                                                    
+    |      ──□────■──                                ──□────□─                                           
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+0.92|                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+----------------------------------------------------------------------------------------------------
+    |.         .         .         .         .         .         .         .         .         .         
+
+Page 6 Visualization (100x50)
+====================================================================================================
+Legend: ■=Selected □=Unselected ─=Cluster ·=Text
+----------------------------------------------------------------------------------------------------
+0.00|                                                                                                    
+    |                                           ·                     ·                                  
+    |    ·                                                                                               
+    |      ·                                                                                             
+    |      ·          ·                                                                                  
+0.10|      ·          ·                                                                                  
+    |      ·              ·                                                                              
+    |      ·                                                                                             
+    |      ·             ·   ·                                                                           
+    |      ·                                                                                             
+0.20|      ·                                         ·                                                   
+    |      ·                          ·                 ·                                                
+    |      ·                                                                                             
+    |      ·                                                           ──□───■──                         
+    |         ·                                                                                          
+0.31|                                                                                                    
+    |      ·                                                                                             
+    |      ·           ──■──    ──□──     ─□──   ──□──           ──□──   ──□──                           
+    |                                                                                                    
+    |                                                                                                    
+0.41|                                                                                                    
+    |                                    ──□────■──                                                      
+    |                                                                                                    
+    |                                                                                                    
+    |                                        ──■────□──                                                  
+0.51|                                                                                                    
+    |                                     ─□────■──                                                      
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+0.61|                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+0.71|                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+0.82|                                                                                                    
+    |       ──□──        ──■─────□──              ─□──                                                   
+    |                                                                                                    
+    |                                                                                                    
+    |                                  ──■────□──                                                        
+0.92|                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+----------------------------------------------------------------------------------------------------
+    |.         .         .         .         .         .         .         .         .         .         
+
+Page 8 Visualization (100x50)
+====================================================================================================
+Legend: ■=Selected □=Unselected ─=Cluster ·=Text
+----------------------------------------------------------------------------------------------------
+0.00|                                                                                                    
+    |                                                                                                    
+    |      ·                                                                                             
+    |             ·                                                                                      
+    |                                                                                                    
+0.10|      ·                                                      ·                                      
+    |                                                                                                    
+    |      ·                                                                                             
+    |      ·                                                                                             
+    |      ·                                                                                             
+0.20|      ·                                                                                             
+    |                                                                                                    
+    |      ·                                             ·                                               
+    |      ·              ·    ·                         ·                                               
+    |                                                                                                    
+0.31|                      ·                                                                             
+    |      ·                                                                                             
+    |      ·                                                                                             
+    |      ·                                                                                             
+    |      ·                                                                                             
+0.41|         ──■──          ──□─                                                                        
+    |                                                                                                    
+    |      ·                                                 ·                                           
+    |      ·                                                                                             
+    |      ·                                                                                             
+0.51|                                                                                                    
+    |      ·                           ·                                                                 
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+0.61|                                                                                                    
+    |                                                                                                    
+    |          ─■──                                                                                      
+    |                                                                                                    
+    |                                                                                                    
+0.71|                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+0.82|                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+0.92|                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+----------------------------------------------------------------------------------------------------
+    |.         .         .         .         .         .         .         .         .         .         
+
+Page 9 Visualization (100x50)
+====================================================================================================
+Legend: ■=Selected □=Unselected ─=Cluster ·=Text
+----------------------------------------------------------------------------------------------------
+0.00|                                                                                                    
+    |                               ·                                                                    
+    |       ·                         ·                                                                  
+    |       ·                               ·                                                            
+    |     ·                                                                                              
+0.10|     ·                                                                                              
+    |     ·                                                                                              
+    |      ·                                                                                             
+    |     ··                                                                                             
+    |     ·                                                                                              
+0.20|     ·                                                                                              
+    |     ·                                                                                              
+    |      ·                                                                                             
+    |        ·                                         ·                                                 
+    |                                                             ·                                      
+0.31|     ·                   ·                                                                          
+    |        ·                                                                                           
+    |        ·                                                                                           
+    |                       ──□──               ──■──                                                    
+    |     ·                                                                                              
+0.41|                                                                                                    
+    |      ·                                               ·                                   ·         
+    |                                                                             ·                      
+    |                                                                                                    
+    |                                                                                                    
+0.51|                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+0.61|                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+0.71|                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+0.82|                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |          ──■─                                                                                      
+    |                                                                                                    
+0.92|                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+    |                                                                                                    
+----------------------------------------------------------------------------------------------------
+    |.         .         .         .         .         .         .         .         .         .         
